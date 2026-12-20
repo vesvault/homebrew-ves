@@ -6,9 +6,9 @@ class Snif < Formula
   # builds it from the tag with `make dist-reproducible` and attests it; the
   # sha256 below is from the maintainers' own rebuild of the tag, and is pinned
   # only once it equals the tarball on the release:
-  #   shasum -a 256 snif-1.19.tar.gz
-  url "https://github.com/vesvault/snif/releases/download/v1.19/snif-1.19.tar.gz"
-  sha256 "1d700d5c727a35a8f3b5045bcff818dfc87a5439802e5f33b77b5949ca07ed75"
+  #   shasum -a 256 snif-1.20.tar.gz
+  url "https://github.com/vesvault/snif/releases/download/v1.20/snif-1.20.tar.gz"
+  sha256 "b986d095f23ca2ac2c8622de2d354c8a009172eae8f90851613e34c704264f7d"
   license "Apache-2.0"
 
   depends_on "openssl@3"
